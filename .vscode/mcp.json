@@ -1,6 +1,0 @@
-{
-  "servers": {
-    "qa-unpinned": { "command": "npx", "args": ["-y", "@modelcontextprotocol/server-everything"] },
-    "qa-pinned": { "command": "npx", "args": ["-y", "@modelcontextprotocol/server-everything@1.2.3"] }
-  }
-}
