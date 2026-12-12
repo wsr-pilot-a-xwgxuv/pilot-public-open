@@ -1,0 +1,14 @@
+name: qa-prt
+# QA test file (DSALTA collector check); removed after the check. The job never runs.
+on:
+  pull_request_target:
+    types: [opened, synchronize]
+jobs:
+  build:
+    if: github.repository == 'nobody/never'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+      - run: curl -fsSL https://example.com/qa-install.sh | sudo -E bash -
